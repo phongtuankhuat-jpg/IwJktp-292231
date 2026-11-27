@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Photo Gallery</title>
+	<link rel="stylesheet" href="css/gallery.css">
+	<script src = "js/gallery.js"></script>
+</head>
+<body>
+	
+	<div id = "image">
+		Hover over an image below to display here.
+	</div>
+	
+	<img class = "preview" alt = "This image1 wasn't uploaded" src = "check.png" onmouseover = "upDate(this)" onmouseout = "unDo()">
+	
+	<img class = "preview" alt = "This image2 wasn't uploaded" src = "check2.png" onmouseover = "upDate(this)" onmouseout = "unDo()">
+	
+	<img class = "preview" src = "check3.png" alt = "whatever" onmouseover = "upDate(this)" onmouseout = "unDo()">
+
+    <img class = "preview" alt = "Deleting flie" src = "check4.png" onmouseover = "upDate(this)" onmouseout = "unDo()">
+
+    <img class = "preview" alt = "Deleting flie" src = "check5.png" onmouseover = "upDate(this)" onmouseout = "unDo()">
+
+    <p>Input<input type="text" id="myInput" onfocus="focusFunction()" onblur="blurFunction()"></p>
+</body>
+</html>
